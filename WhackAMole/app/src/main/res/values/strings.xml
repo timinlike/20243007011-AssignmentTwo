@@ -13,4 +13,6 @@
     <string name="colour_purple">Purple</string>
     <string name="colour_pink">Pink</string>
     <string name="submit">Submit</string>
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="leaderboard_avatar">Player avatar</string>
 </resources>
