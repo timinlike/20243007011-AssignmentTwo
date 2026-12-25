@@ -3,4 +3,14 @@
     <string name="timer_default">Timer: 0</string>
     <string name="score_default">Score: 0</string>
     <string name="mole_hole">Mole hole</string>
+    <string name="player_score_default">Score: 0</string>
+    <string name="enter_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="colour_grey">Grey</string>
+    <string name="colour_blue">Blue</string>
+    <string name="colour_orange">Orange</string>
+    <string name="colour_green">Green</string>
+    <string name="colour_purple">Purple</string>
+    <string name="colour_pink">Pink</string>
+    <string name="submit">Submit</string>
 </resources>
